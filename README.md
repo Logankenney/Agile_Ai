@@ -1,4 +1,4 @@
-# Agile-Ai
+# Agile_Ai
 
 Agile Ai — website
 Static single-page site for Agile Ai, served by GitHub Pages from `main` via `.github/workflows/pages.yml`.
