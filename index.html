@@ -1,0 +1,447 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Agile Ai is AI project management for teams that build. Schedules from your own spreadsheets, a live critical path, daily logs and action items, with every recommendation approved by a named person.">
+<link rel="canonical" href="https://logankenney.github.io/Agile_Ai/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Agile Ai">
+<meta property="og:title" content="Agile Ai · AI project management for teams that build">
+<meta property="og:description" content="Agile Ai is AI project management for teams that build. Schedules from your own spreadsheets, a live critical path, daily logs and action items, with every recommendation approved by a named person.">
+<meta property="og:url" content="https://logankenney.github.io/Agile_Ai/">
+<meta property="og:image" content="https://logankenney.github.io/Agile_Ai/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Agile Ai. Every next step, on schedule.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Agile Ai · AI project management for teams that build">
+<meta name="twitter:description" content="Agile Ai is AI project management for teams that build. Schedules from your own spreadsheets, a live critical path, daily logs and action items, with every recommendation approved by a named person.">
+<meta name="twitter:image" content="https://logankenney.github.io/Agile_Ai/og-image.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Agile Ai", "applicationCategory": "BusinessApplication", "operatingSystem": "Windows", "url": "https://logankenney.github.io/Agile_Ai/", "image": "https://logankenney.github.io/Agile_Ai/apple-touch-icon.png", "description": "Agile Ai is AI project management for teams that build. Schedules from your own spreadsheets, a live critical path, daily logs and action items, with every recommendation approved by a named person.", "publisher": {"@type": "Organization", "name": "Mentis Veritas", "url": "https://mentisveritas.com/"}}</script>
+<title>Agile Ai · AI project management for teams that build</title>
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#f7f5ef">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+  /* Agile Ai (2026-11-30). The family sheet (Smart Docs Ai, Noodle Mind Ai): paper ground, ink text; schedule teal and critical-path coral; no cards, frames or filled panels. */
+  :root {
+    --bg: #f7f5ef; --bg-2: #efece3; --fg: #17202a; --fg-2: #4f5a66; --rule: rgba(23,32,42,.14);
+    --accent: #0b7a8f; --accent-2: #b4541f; --accent-soft: #d6eef2; --amber: #c9811a; --ink: #17202a;
+    --r: 14px; color-scheme: light;
+    --display: "Fraunces", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+    --body: "Inter", "Segoe UI", Helvetica, Arial, sans-serif;
+    --mono: "IBM Plex Mono", "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-padding-top: 4rem; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 18px; line-height: 1.65; -webkit-font-smoothing: antialiased; }
+  a { color: inherit; }
+  .wrap { max-width: 78ch; margin: 0 auto; padding-left: max(20px, env(safe-area-inset-left, 0px)); padding-right: max(20px, env(safe-area-inset-right, 0px)); }
+
+  /* Header: the family header. Thin translucent bar, small mark at left, evenly spaced small text links. Static on every screen size. */
+  .site-header { position: sticky; top: 0; z-index: 10; background: rgba(247,245,239,.84); -webkit-backdrop-filter: saturate(180%) blur(20px); backdrop-filter: saturate(180%) blur(20px); padding-top: env(safe-area-inset-top, 0px); }
+  .site-header .wrap { max-width: 1024px; height: 48px; display: flex; align-items: center; justify-content: space-between; gap: 0; }
+  .brand { display: flex; align-items: center; text-decoration: none; opacity: .9; }
+  .brand:hover { opacity: 1; }
+  .mark { width: 22px; height: 22px; flex: none; }
+  .brand-name { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  nav.primary { display: flex; flex: 1; justify-content: space-evenly; align-items: center; margin: 0 1.5rem; }
+  nav.primary a { font-size: 12px; font-weight: 400; letter-spacing: -.01em; text-decoration: none; color: var(--fg); opacity: .8; padding: 0 .25rem; line-height: 48px; transition: opacity .2s ease; }
+  nav.primary a:hover, nav.primary a[aria-current="true"] { opacity: 1; }
+  .hdr-spacer { display: inline-block; width: 28px; height: 28px; }
+  @media (max-width: 760px) {
+    .site-header .wrap { height: auto; flex-wrap: wrap; padding-top: 2px; }
+    .brand, .hdr-spacer { height: 40px; }
+    .hdr-spacer { order: 2; }
+    nav.primary { order: 3; flex: 1 0 100%; margin: 0; justify-content: space-between; gap: .25rem; height: 32px; }
+    nav.primary a { font-size: 11px; line-height: 32px; padding: 0; letter-spacing: 0; white-space: nowrap; }
+    html { scroll-padding-top: 6rem; }
+  }
+
+  main { display: flex; flex-direction: column; padding-block: 3.5rem 4.5rem; }
+  section > .wrap { display: flex; flex-direction: column; gap: 1.5rem; }
+  h1, .h1 { font-family: var(--display); font-weight: 600; font-variation-settings: "opsz" 144; font-size: clamp(3rem, 9vw, 5.2rem); line-height: 1; letter-spacing: -.02em; margin: 0; text-wrap: balance; }
+  h2 { font-family: var(--display); font-weight: 600; font-size: clamp(1.75rem, 4vw, 2.4rem); line-height: 1.15; margin: 0; text-wrap: balance; letter-spacing: -.01em; }
+  h3 { font-family: var(--display); font-weight: 600; font-size: 1.2rem; line-height: 1.3; margin: 0; }
+  p { margin: 0; }
+  .lede { font-size: 1.2rem; color: var(--fg-2); max-width: 60ch; }
+  .lede strong { color: var(--fg); font-weight: 500; display: block; margin-bottom: .5rem; font-size: 1.25rem; line-height: 1.35; }
+  .muted { color: var(--fg-2); font-size: 1.1rem; }
+
+  /* Logo stage: the whole first screen is the animated mark, then the headline, tagline and one link. */
+  .logo-stage { min-height: calc(100svh - 82px - env(safe-area-inset-top, 0px)); place-items: center; position: relative; margin-top: -3.5rem; }
+  .home-intro { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 1.75rem; padding: 1rem 0 2.5rem; }
+  .home-logo { position: relative; display: grid; place-items: center; }
+  .home-text { display: flex; flex-direction: column; align-items: center; gap: 1rem; }
+  .home-text h1 { font-size: clamp(2.6rem, 8vw, 4.4rem); }
+  .home-text .tagline { font-size: 1.25rem; font-weight: 500; color: var(--fg); line-height: 1.35; margin: 0; }
+  .home-text .actions { margin-top: .25rem; }
+  /* Home animation: a schedule draws itself, the critical path lights, Pace proposes. Canvas-drawn; a finished frame under reduced motion. */
+  .logo { width: min(62vw, 300px); height: auto; aspect-ratio: 1; display: block; position: relative; z-index: 1; border-radius: 50%; background: var(--ink); will-change: transform; }
+  .home-logo::before { content: ""; position: absolute; left: 50%; top: 50%; width: min(96vw, 560px); aspect-ratio: 1; transform: translate(-50%, -50%); border-radius: 50%; pointer-events: none; will-change: transform, opacity;
+    background: radial-gradient(circle, rgba(11,122,143,.26) 0%, rgba(11,122,143,.12) 30%, rgba(180,84,31,.06) 48%, transparent 68%); animation: glowin 1.2s ease 3.3s both; }
+  @keyframes glowin { from { opacity: 0; } to { opacity: 1; } }
+  @keyframes fadein { from { opacity: 0; } to { opacity: 1; } }
+  @media (prefers-reduced-motion: no-preference) {
+    .logo { animation: float 8s ease-in-out 1s infinite; }
+    .home-logo::before { animation: glowin 1.2s ease 3.3s both, pulse 8s ease-in-out 4.5s infinite; }
+    .home-text { animation: fadein .7s ease .8s both; }
+    @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+    @keyframes pulse { 0%, 100% { opacity: 1; transform: translate(-50%, -50%) scale(1); } 50% { opacity: .8; transform: translate(-50%, -50%) scale(1.06); } }
+  }
+  @media (prefers-reduced-motion: reduce) { .home-logo::before, .home-text { animation: none; } }
+  .anim-toggle { font: 500 .8rem var(--body); color: var(--fg-2); background: none; border: 0; padding: .3rem .6rem; margin-top: -1rem; cursor: pointer; opacity: .7; transition: opacity .18s ease, color .18s ease; }
+  .anim-toggle:hover, .anim-toggle:focus-visible { opacity: 1; color: var(--accent); }
+  /* Meet Pace: her portrait on the About page, the same dark round stage as the home mark */
+  .mee { width: min(52vw, 220px); height: auto; aspect-ratio: 1; display: block; margin: .5rem auto 0; border-radius: 50%; background: var(--ink); }
+
+  /* Pages: one view at a time, chosen by the URL hash */
+  .page { display: none; }
+  .page.active { display: block; animation: pagein .35s ease; }
+  .page.logo-stage.active { display: grid; }
+  @keyframes pagein { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+  @media (prefers-reduced-motion: reduce) { .page.active { animation: none; } }
+  main { min-height: calc(100svh - 48px - 12rem); }
+  .page:not(.logo-stage) > .wrap { align-items: center; text-align: center; }
+  .page:not(.logo-stage) .lede, .page:not(.logo-stage) .intro, .page:not(.logo-stage) .note { margin-left: auto; margin-right: auto; }
+  .page:not(.logo-stage) .actions { justify-content: center; }
+  .panel, .steps, .grid, .faq-list, .status { width: 100%; text-align: left; }
+  .grid { text-align: center; }
+  .status { align-items: center; text-align: center; }
+  .contact { justify-content: center; }
+  .steps li div { text-align: left; }
+  .hero { padding-block: clamp(1.5rem, 6vw, 4rem) 0; }
+  .hero .wrap { gap: 1.75rem; }
+  .hero h1, .hero .h1 { font-size: clamp(3.4rem, 11vw, 6.5rem); }
+  .hero .h1 { margin: 0; }
+  .hero .lede { font-size: 1.2rem; max-width: 52ch; }
+  .hero .lede strong { font-size: 1.35rem; }
+  .hero h2 { margin-top: 2.5rem; }
+  .actions { display: flex; gap: .75rem; flex-wrap: wrap; }
+  /* Floating buttons and tabs: bare text; a soft green haze when hovered, focused or active. */
+  .btn, .tabs button { position: relative; isolation: isolate; font: 500 1rem var(--body); text-decoration: none; padding: .7rem 1.25rem; border-radius: 999px; border: 0; background: transparent; color: var(--fg); cursor: pointer; transition: transform .18s ease, text-shadow .18s ease, color .18s ease, opacity .18s ease; opacity: .85; }
+  .btn::before { content: ""; position: absolute; inset: -40% -22%; z-index: -1; border-radius: 999px; background: radial-gradient(ellipse at center, rgba(11,122,143,.4) 0%, rgba(11,122,143,.16) 45%, transparent 72%); filter: blur(10px); opacity: 0; transform: scale(.85); transition: opacity .22s ease, transform .22s ease; pointer-events: none; }
+  .btn:hover::before, .btn:focus-visible::before { opacity: 1; transform: scale(1); }
+  .btn:hover, .btn:focus-visible { transform: translateY(-1px); color: var(--fg); opacity: 1; text-shadow: 0 0 10px rgba(11,122,143,.45), 0 0 24px rgba(11,122,143,.25); }
+  .btn.primary { color: var(--accent); opacity: 1; font-weight: 700; }
+  .btn.primary:hover, .btn.primary:focus-visible { color: var(--accent); }
+  .btn:active, .tabs button:active { transform: translateY(0); }
+  :focus-visible { outline: 2px solid var(--accent-2); outline-offset: 3px; }
+  .btn:focus-visible, .tabs button:focus-visible { outline: none; }
+  .tabs { display: flex; flex-wrap: wrap; justify-content: center; gap: .6rem; align-self: center; max-width: 100%; }
+  .tabs button { font-size: 1rem; color: var(--fg); opacity: .6; padding: .6rem 1.1rem; white-space: nowrap; transition: opacity .2s ease; }
+  .tabs button:hover, .tabs button:focus-visible, .tabs button[aria-selected="true"] { opacity: 1; }
+  .panel { display: grid; grid-template-columns: 1fr; gap: 1.25rem; }
+  .panel[hidden] { display: none; }
+  .panel .col { padding: .5rem .25rem; max-width: 40rem; margin: 0 auto; text-align: center; }
+  .panel .col h4 { font-family: var(--body); font-size: .8rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--accent); margin: 0 0 .75rem; }
+  .panel .col p { color: var(--fg-2); font-size: 1.05rem; line-height: 1.7; }
+  /* Steps */
+  .steps { list-style: none; margin: 0 auto; padding: 0; counter-reset: step; display: grid; gap: .25rem; max-width: 40rem; }
+  .steps li { display: grid; grid-template-columns: 2.6rem 1fr; gap: 1.1rem; align-items: start; padding: 1rem 0; counter-increment: step; }
+  .steps li::before { content: counter(step); display: grid; place-items: center; width: 2.4rem; height: 2.4rem; border-radius: 999px; background: var(--accent-soft); color: var(--accent); font: 600 .95rem var(--body); }
+  .steps li p { color: var(--fg-2); margin-top: .3rem; font-size: 1.05rem; }
+  /* Principles grid */
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); gap: 1.25rem 2rem; }
+  .card { padding: .75rem .25rem; display: flex; flex-direction: column; gap: .4rem; }
+  .card h3 { color: var(--accent); font-family: var(--body); font-weight: 600; font-size: 1.05rem; }
+  .card p { color: var(--fg-2); font-size: 1.05rem; }
+  /* A sample look-ahead on the What it does page: open table, hairline rows */
+  .log { width: 100%; overflow-x: auto; }
+  .log table { width: 100%; border-collapse: collapse; font-size: .95rem; text-align: left; }
+  .log th, .log td { padding: .7rem .8rem .7rem 0; border-bottom: 1px solid var(--rule); vertical-align: top; }
+  .log th { font-family: var(--body); font-size: .75rem; letter-spacing: .06em; text-transform: uppercase; color: var(--accent-2); font-weight: 600; }
+  .log code { font-family: var(--mono); font-size: .9rem; }
+  .log .ok { color: var(--accent); font-weight: 600; }
+  .log .wait { color: var(--amber); font-weight: 600; }
+  .log a { color: var(--accent-2); }
+  /* FAQ */
+  .faq-list { display: grid; gap: 0; max-width: 44rem; margin: 0 auto; }
+  details { border-bottom: 1px solid var(--rule); padding: 0; }
+  details:first-of-type { border-top: 1px solid var(--rule); }
+  summary { cursor: pointer; padding: 1.1rem 0; font-weight: 500; font-size: 1.1rem; list-style: none; display: flex; justify-content: space-between; gap: 1rem; }
+  summary::-webkit-details-marker { display: none; }
+  summary::after { content: "+"; color: var(--accent); font-weight: 500; font-size: 1.2rem; line-height: 1; }
+  details[open] summary::after { content: "−"; }
+  details p { color: var(--fg-2); padding-bottom: 1.2rem; font-size: 1.05rem; }
+  /* Contact */
+  .status { padding: clamp(1rem, 4vw, 2rem) 0; display: flex; flex-direction: column; gap: 1.1rem; }
+  .contact { display: flex; align-items: center; gap: .75rem; flex-wrap: wrap; }
+  .contact .email { font-family: var(--mono); font-size: 1.05rem; color: var(--fg); opacity: 1; }
+  footer { padding-block: 1.75rem 3rem; font-size: .9rem; color: var(--fg-2); }
+  footer .wrap { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+  footer nav { display: flex; gap: 1.1rem; flex-wrap: wrap; }
+  footer a { text-decoration: none; }
+  footer a:hover { color: var(--fg); }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="#home" aria-label="Agile Ai home">
+      <svg class="mark" viewBox="0 0 200 200" aria-hidden="true">
+        <circle cx="100" cy="100" r="100" fill="#17202a"/>
+        <g fill="none" stroke="#f7f5ef" stroke-width="13" stroke-linecap="round">
+          <path d="M46 66 h52" stroke-opacity=".55"/>
+          <path d="M78 100 h58" stroke-opacity=".8"/>
+          <path d="M112 134 h30"/>
+        </g>
+        <path d="M158 122 l12 12 l-12 12 l-12 -12 z" fill="#35c8e6"/>
+      </svg>
+      <span class="brand-name">Agile Ai</span>
+    </a>
+    <nav class="primary" id="primary-nav" aria-label="Sections">
+      <a href="#services">What it does</a>
+      <a href="#process">How it works</a>
+      <a href="#about">About</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Early access</a>
+    </nav>
+    <span class="hdr-spacer" aria-hidden="true"></span>
+  </div>
+</header>
+
+<main>
+
+  <section id="home" class="page logo-stage" aria-label="Agile Ai">
+    <!-- Home animation (2026-11-30): a schedule draws itself bar by bar with its links, the critical path lights coral, the today line sweeps across, and Pace, the Agile Ai agent, steps in with a proposal. Loops every 12 s. Drawn on canvas by the script below. -->
+    <div class="home-intro">
+    <div class="home-logo">
+    <canvas class="logo" id="agile-logo" width="600" height="600" role="img" aria-label="Agile Ai: a Gantt chart draws itself, its critical path lights up, and Pace, the Agile Ai visual agent, steps in beside it with a recommendation"></canvas>
+    </div>
+    <button class="anim-toggle" type="button" id="anim-toggle" aria-pressed="false" hidden>Pause animation</button>
+    <div class="home-text">
+      <h1>Every next step. On schedule.</h1>
+      <p class="tagline">AI project management for teams that build.</p>
+      <div class="actions"><a class="btn primary" href="#services">See what it does</a></div>
+    </div>
+    </div>
+  </section>
+
+  <section id="services" class="page" aria-labelledby="services-h">
+    <div class="wrap">
+      <h2 id="services-h">Plan the work. Log the day. Know what moves next.</h2>
+      <div class="tabs" role="tablist" aria-label="What it does">
+        <button role="tab" id="tab-schedule" aria-selected="true" aria-controls="panel-schedule">Schedule</button>
+        <button role="tab" id="tab-track" aria-selected="false" aria-controls="panel-track" tabindex="-1">Track</button>
+        <button role="tab" id="tab-recommend" aria-selected="false" aria-controls="panel-recommend" tabindex="-1">Recommend</button>
+        <button role="tab" id="tab-connect" aria-selected="false" aria-controls="panel-connect" tabindex="-1">Connect</button>
+      </div>
+
+      <div class="panel" role="tabpanel" id="panel-schedule" aria-labelledby="tab-schedule">
+        <div class="col"><h4>What it does</h4><p>Bring the spreadsheet you already have. Agile Ai reads the task and duration table, learns your column headings, links the predecessors and works out the dates, the float and the critical path on your own work calendar. Out comes a Gantt chart, as a picture, as Excel or as a Microsoft Project file. Save a baseline, and every later change is measured against it.</p></div>
+      </div>
+
+      <div class="panel" role="tabpanel" id="panel-track" aria-labelledby="tab-track" hidden>
+        <div class="col"><h4>What it does</h4><p>Daily logs, action items and time on each task go in once and move the schedule. Hours logged on a task update how much is left, and how long that kind of work really takes. Procurement lines are tied to the tasks that need them, so a late delivery shows up as a late start before it happens.</p></div>
+        <div class="log" aria-label="Example three week look-ahead">
+          <table>
+            <thead><tr><th>Task</th><th>Start</th><th>Finish</th><th>Owner</th><th>Float</th><th>State</th></tr></thead>
+            <tbody>
+              <tr><td><code>T-0012</code> Footings, grid A to D</td><td>2026-12-08</td><td>2026-12-11</td><td>Civil</td><td><code>0</code></td><td class="wait">Critical</td></tr>
+              <tr><td><code>T-0013</code> Steel delivery</td><td>2026-12-14</td><td>2026-12-14</td><td>Procurement</td><td><code>0</code></td><td class="wait">Order by 2026-11-25</td></tr>
+              <tr><td><code>T-0016</code> Underground services</td><td>2026-12-09</td><td>2026-12-15</td><td>Mechanical</td><td><code>6</code></td><td class="ok">Ready</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="panel" role="tabpanel" id="panel-recommend" aria-labelledby="tab-recommend" hidden>
+        <div class="col"><h4>What it does</h4><p>Pace reads the whole project and proposes: the next two week sprint, the order that has to be placed today, the critical task with no owner, the estimate that history says is short, the finish date at risk. Each proposal says why and exactly what it would change. Nothing changes until a named person approves it, and the decision is kept on the record.</p></div>
+      </div>
+
+      <div class="panel" role="tabpanel" id="panel-connect" aria-labelledby="tab-connect" hidden>
+        <div class="col"><h4>What it does</h4><p>Excel and CSV in and out. Procurement reports in. Gantt charts in and out as Microsoft Project XML. Building models in as IFC, each element tied to its task so the model shows what is built, in progress and late. PDF mark-up summaries become action items. Tekla, Procore and Bluebeam connectors are planned and are listed as planned until they work.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="process" class="page" aria-labelledby="process-h">
+    <div class="wrap">
+      <h2 id="process-h">Five steps, every week.</h2>
+      <ol class="steps">
+        <li><div><h3>Bring the plan</h3><p>Import the task list, the procurement report and the model. Each record gets a number and Rev 0.</p></div></li>
+        <li><div><h3>See the schedule</h3><p>Dates, float and the critical path on your calendar, with a finish range from a thousand simulated runs.</p></div></li>
+        <li><div><h3>Log the day</h3><p>Weather, crew, work done, hours on each task and what is blocked. Five minutes, once.</p></div></li>
+        <li><div><h3>Decide</h3><p>Pace proposes the next moves. A named person approves or rejects each one.</p></div></li>
+        <li><div><h3>Keep the record</h3><p>Every change is a revision in an action log that cannot be edited afterwards, and the next estimate learns from it.</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="about" class="page hero" aria-labelledby="about-h">
+    <div class="wrap">
+      <h2 id="about-h" class="h1">Work, in view.</h2>
+      <p class="lede"><strong>The plan and the day, in one place.</strong> Agile Ai is built for one job: keeping the schedule honest. What was planned, what was done, what it took, and what has to move next. For a crew of three or a programme of hundreds of tasks.</p>
+      <div class="actions">
+        <a class="btn primary" href="#contact">Get early access</a>
+        <a class="btn" href="#services">See what it does</a>
+      </div>
+      <h2>Why the name.</h2>
+      <p class="lede">Agile is the habit: short plans, checked against what really happened, adjusted every week. Ai is the part that does the reading, the arithmetic and the chasing, and the family it belongs to. Your project data stays yours and never trains anything for anyone else.</p>
+      <div class="grid">
+        <div class="card"><h3>Scheduled</h3><p>Every task has dates, float and an owner.</p></div>
+        <div class="card"><h3>Logged</h3><p>Every day and every hour is on record.</p></div>
+        <div class="card"><h3>Explainable</h3><p>Every recommendation says why.</p></div>
+        <div class="card"><h3>Approved</h3><p>A named person decides. Always.</p></div>
+        <div class="card"><h3>Yours</h3><p>Your data, your computer, your export.</p></div>
+      </div>
+      <h2 id="pace-h">Meet Pace.</h2>
+      <canvas class="mee" id="pace-portrait" width="360" height="360" role="img" aria-label="Pace, the Agile Ai visual agent: a small wireframe girl in a hard hat and a teal Agile Ai lab coat with an AI agent badge, a sprint card floating at her shoulder, waving, then pointing at a small Gantt chart with a tick"></canvas>
+      <p class="lede">Pace is the face of Agile Ai, our visual agent. Watch her and you see what the product does: she reads the schedule, spots what will slip and puts a proposal in front of you. She only proposes. Approval stays with you.</p>
+    </div>
+  </section>
+
+  <section id="faq" class="page" aria-labelledby="faq-h">
+    <div class="wrap">
+      <h2 id="faq-h">What we get asked first.</h2>
+      <div class="faq-list">
+        <details><summary>What is Agile Ai?</summary><p>Project management with AI inside. A schedule built from your own task list, a critical path, Gantt charts, daily logs, action items, a duration log, procurement tracking and a dashboard, with recommendations a named person approves.</p></details>
+        <details><summary>Do I have to rebuild my schedule?</summary><p>No. Import the Excel or CSV table you have, or a Microsoft Project XML file. Agile Ai recognises the usual column headings and remembers the ones you correct, so the second import is quicker than the first.</p></details>
+        <details><summary>Who is Pace?</summary><p>Our visual agent, the animated face of Agile Ai. She shows what the product does: reading the project and proposing the next move. She is a drawing, not a person, and she approves nothing. A named person decides every recommendation.</p></details>
+        <details><summary>Does the AI change my schedule?</summary><p>Not by itself. It proposes a change, says why and shows exactly what would change. The change is applied only when a named person approves it, and the approval is kept in the action log.</p></details>
+        <details><summary>How does it learn?</summary><p>From your own records. When finished tasks of one kind keep taking longer than planned, the duration log shows the factor and Pace proposes applying it to the tasks not yet started. It learns your column headings the same way. Nothing you store trains a model for anyone else.</p></details>
+        <details><summary>Does it work with BIM?</summary><p>Yes. Import an IFC model from Revit, Tekla, ArchiCAD or any BIM tool. Each element can be tied to a schedule task, and the model view colours it built, in progress, late or planned.</p></details>
+        <details><summary>Which tools does it connect to?</summary><p>Today: Excel, CSV, Microsoft Project XML, IFC models and PDF mark-up summaries. Tekla, Procore and Bluebeam connectors are planned. We list a connector as working only when it works.</p></details>
+        <details><summary>Where is my data kept?</summary><p>On your own computer. The Windows app holds the records and syncs with your own Jarvis installation when one is running. You can export everything at any time.</p></details>
+        <details><summary>When can I use it?</summary><p>Early access is opening soon. Leave your email and the kind of projects you run, and you are on the list.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="page" aria-labelledby="contact-h">
+    <div class="wrap">
+      <div class="status">
+        <h2 id="contact-h">Running a project? Get early access.</h2>
+        <p class="muted">Tell us what you are building and how you schedule it today, in a sentence. We reply within two business days, and you are first in line.</p>
+        <div class="contact">
+          <a class="btn email" href="mailto:hello@mentisveritas.com?subject=Agile%20Ai%20enquiry">hello@mentisveritas.com</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Agile Ai · a <a href="https://mentisveritas.com/" rel="noopener">Mentis Veritas</a> product</span>
+    <nav aria-label="Footer">
+      <a href="#services">What it does</a>
+      <a href="#about">About</a>
+      <a href="#contact">Early access</a>
+      <a href="mailto:hello@mentisveritas.com?subject=Agile%20Ai%20enquiry">hello@mentisveritas.com</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="pace.js"></script>
+<script>
+  (function () {
+    // Tabs
+    var tabs = Array.prototype.slice.call(document.querySelectorAll('[role="tab"]'));
+    function select(tab) {
+      tabs.forEach(function (t) {
+        var on = t === tab;
+        t.setAttribute('aria-selected', on ? 'true' : 'false');
+        t.tabIndex = on ? 0 : -1;
+        document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
+      });
+      tab.focus();
+    }
+    tabs.forEach(function (t, i) {
+      t.addEventListener('click', function () { select(t); });
+      t.addEventListener('keydown', function (e) {
+        var n = i;
+        if (e.key === 'ArrowRight') n = i + 1; else if (e.key === 'ArrowLeft') n = i - 1; else return;
+        e.preventDefault(); select(tabs[(n + tabs.length) % tabs.length]);
+      });
+    });
+
+    // Pages: show the one named in the hash; the logo is the home page
+    var pages = Array.prototype.slice.call(document.querySelectorAll('.page'));
+    var links = Array.prototype.slice.call(document.querySelectorAll('nav.primary a'));
+    function show() {
+      var id = (location.hash || '#home').slice(1);
+      if (!document.getElementById(id) || !/\bpage\b/.test(document.getElementById(id).className)) id = 'home';
+      pages.forEach(function (p) { p.classList.toggle('active', p.id === id); });
+      links.forEach(function (a) { a.setAttribute('aria-current', a.getAttribute('href') === '#' + id ? 'true' : 'false'); });
+      document.title = id === 'home' ? 'Agile Ai' : 'Agile Ai · ' + ({services: 'What it does', process: 'How it works', about: 'About', faq: 'FAQ', contact: 'Early access'}[id] || '');
+      requestAnimationFrame(function () { window.scrollTo(0, 0); });
+    }
+    window.addEventListener('hashchange', show);
+    show();
+
+    var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    function ease(t0, dur, t) { var v = Math.max(0, Math.min(1, (t - t0) / dur)); return v * v * (3 - 2 * v); }
+
+    // Home animation (2026-11-30). Six bars draw in order on a week grid, each tied to the one before; the critical path
+    // turns coral; the today line sweeps in; then Pace steps in at the right and one bar moves a week earlier with a tick:
+    // her proposal, approved. Loops every 12 s; a pause control under the canvas; a finished frame under reduced motion.
+    (function () {
+      var cv = document.getElementById('agile-logo'); if (!cv || !cv.getContext) return;
+      var ctx = cv.getContext('2d'), paper = '247,245,239', teal = '53,200,230', coral = '255,156,135', green = '93,255,176';
+      function rgba(c, a) { return 'rgba(' + c + ',' + a + ')'; }
+      var X0 = 120, DAY = 15, Y0 = 190, ROW = 38;
+      var bars = [[0, 5, 1], [5, 4, 1], [3, 6, 0], [9, 6, 1], [11, 4, 0], [15, 5, 1]];   // start day, days, on the critical path
+      var links = [[0, 1], [1, 3], [3, 5], [0, 2], [2, 4]];
+      function bar(i, t) {
+        var b = bars[i], grow = ease(.5 + i * .55, .6, t), crit = b[2] ? ease(4.6, .7, t) : 0;
+        var shift = i === 4 ? -3 * DAY * ease(8.6, .8, t) : 0, x = X0 + b[0] * DAY + shift, y = Y0 + i * ROW, w = b[1] * DAY * grow;
+        if (grow <= 0) return;
+        ctx.lineWidth = 3; ctx.lineJoin = 'round';
+        ctx.fillStyle = crit ? rgba(coral, .16 * crit) : rgba(teal, .1); ctx.strokeStyle = crit > .5 ? rgba(coral, .95) : rgba(i === 4 && t > 9.4 ? green : teal, .9);
+        ctx.beginPath(); ctx.rect(x, y, w, 18); ctx.fill(); ctx.stroke();
+        ctx.fillStyle = rgba(paper, .5 * grow); ctx.fillRect(60, y + 7, 44, 4);
+      }
+      function link(l, t) {
+        var a = bars[l[0]], b = bars[l[1]], u = ease(.9 + l[1] * .55, .5, t); if (u <= 0) return;
+        var x1 = X0 + (a[0] + a[1]) * DAY, y1 = Y0 + l[0] * ROW + 18, y2 = Y0 + l[1] * ROW + 9, x2 = X0 + b[0] * DAY + (l[1] === 4 ? -3 * DAY * ease(8.6, .8, t) : 0);
+        var crit = a[2] && b[2] ? ease(4.6, .7, t) : 0;
+        ctx.strokeStyle = crit > .5 ? rgba(coral, .7 * u) : rgba(paper, .4 * u); ctx.lineWidth = 2;
+        ctx.beginPath(); ctx.moveTo(x1 - 6, y1); ctx.lineTo(x1 - 6, y2); ctx.lineTo(Math.max(x1 - 6, x2 - 2), y2); ctx.stroke();
+      }
+      function frame(t) {
+        ctx.clearRect(0, 0, 600, 600);
+        var fade = 1 - ease(11.2, .7, t);
+        ctx.save(); ctx.globalAlpha = fade;
+        for (var w = 0; w <= 4; w++) { ctx.strokeStyle = rgba(paper, .12); ctx.lineWidth = 1; ctx.beginPath(); ctx.moveTo(X0 + w * 5 * DAY, 160); ctx.lineTo(X0 + w * 5 * DAY, 430); ctx.stroke(); }
+        ctx.strokeStyle = rgba(paper, .35); ctx.lineWidth = 2; ctx.beginPath(); ctx.moveTo(60, 160); ctx.lineTo(X0 + 20 * DAY + 10, 160); ctx.stroke();
+        links.forEach(function (l) { link(l, t); });
+        for (var i = 0; i < bars.length; i++) bar(i, t);
+        var sweep = ease(5.6, 1.4, t); if (sweep > 0) { var tx = X0 + 7 * DAY * sweep; ctx.setLineDash([6, 6]); ctx.strokeStyle = rgba('255,184,77', .9); ctx.lineWidth = 2; ctx.beginPath(); ctx.moveTo(tx, 150); ctx.lineTo(tx, 436); ctx.stroke(); ctx.setLineDash([]); }
+        var d = ease(4.0, .5, t); if (d > 0) { var dx = X0 + 20 * DAY, dy = Y0 + 5 * ROW + 9; ctx.fillStyle = rgba('255,184,77', d); ctx.beginPath(); ctx.moveTo(dx, dy - 9 * d); ctx.lineTo(dx + 9 * d, dy); ctx.lineTo(dx, dy + 9 * d); ctx.lineTo(dx - 9 * d, dy); ctx.fill(); }
+        var tick = ease(9.4, .4, t); if (tick > 0) { var kx = X0 + 8 * DAY + 4 * DAY + 14, ky = Y0 + 4 * ROW + 9; ctx.strokeStyle = rgba(green, tick); ctx.lineWidth = 4; ctx.lineCap = 'round'; ctx.beginPath(); ctx.moveTo(kx, ky); ctx.lineTo(kx + 6, ky + 6); ctx.lineTo(kx + 6 + 10 * tick, ky + 6 - 12 * tick); ctx.stroke(); }
+        var pop = ease(7.2, .5, t);
+        if (pop > 0 && window.MeePace) { ctx.save(); ctx.translate(446, 512); ctx.scale(.66 * pop, .66 * pop); window.MeePace.draw(ctx, Math.max(0, t - 7.2), 1, { bubble: false, card: false, left: t > 9.4 ? 'thumb' : 'down', right: t > 8.2 && t < 9.4 ? 'point' : t > 9.4 ? 'down' : 'wave', load: t > 8 && t < 9.4 ? .8 : .1 }); ctx.restore(); }
+        ctx.restore();
+      }
+      var LOOP = 12, t0 = null, paused = false, held = 0, btn = document.getElementById('anim-toggle');
+      if (reduce) { frame(10.4); return; }
+      function tickFrame(now) { if (t0 === null) t0 = now; if (!paused) { held = ((now - t0) / 1000) % LOOP; frame(held); } requestAnimationFrame(tickFrame); }
+      requestAnimationFrame(tickFrame);
+      btn.hidden = false;
+      btn.addEventListener('click', function () {
+        paused = !paused; btn.setAttribute('aria-pressed', paused ? 'true' : 'false'); btn.textContent = paused ? 'Play animation' : 'Pause animation';
+        if (!paused) t0 = performance.now() - held * 1000;
+      });
+    })();
+
+    // Meet Pace: her portrait, drawn by the same script Jarvis uses (pace.js)
+    (function () {
+      var cv = document.getElementById('pace-portrait'); if (!cv || !cv.getContext || !window.MeePace) return;
+      var ctx = cv.getContext('2d'), start = null;
+      function draw(t) { ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.clearRect(0, 0, 360, 360); ctx.translate(170, 338); ctx.scale(1.02, 1.02); window.MeePace.draw(ctx, t, 1, {}); }
+      if (reduce) { draw(2.8); return; }
+      (function loop(now) { if (start === null) start = now; if (cv.offsetParent !== null) draw(((now - start) / 1000) % 9); requestAnimationFrame(loop); })(performance.now());
+    })();
+  })();
+</script>
+</body>
+</html>
