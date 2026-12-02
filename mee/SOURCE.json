@@ -1,0 +1,12 @@
+{
+  "Pace": {
+    "agent": "Pace",
+    "bytes": 26365,
+    "control": "Jarvis Mee Agents",
+    "global": "MeePace",
+    "mee_rev": 10,
+    "path": "mee/pace.js",
+    "sha256": "1b8017efab2bd61a7549be89c39f1c6cf02ba07cb5e20dccc6bd09127880356d",
+    "source": "docs/Mee Agents/Pace/pace.js"
+  }
+}
