@@ -3,30 +3,30 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Agile Ai is AI project management for teams that build. Schedules from your own spreadsheets, a live critical path, daily logs and action items, with every recommendation approved by a named person.">
+<meta name="description" content="Agile Ai: Ai project management. Every next step, on schedule. Schedules from your own spreadsheets, a live critical path, daily logs and action items, with every recommendation approved by a named person.">
 <link rel="canonical" href="https://logankenney.github.io/Agile_Ai/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Agile Ai">
-<meta property="og:title" content="Agile Ai · AI project management for teams that build">
-<meta property="og:description" content="Agile Ai is AI project management for teams that build. Schedules from your own spreadsheets, a live critical path, daily logs and action items, with every recommendation approved by a named person.">
+<meta property="og:title" content="Agile Ai · Ai project management. Every next step, on schedule.">
+<meta property="og:description" content="Agile Ai: Ai project management. Every next step, on schedule. Schedules from your own spreadsheets, a live critical path, daily logs and action items, with every recommendation approved by a named person.">
 <meta property="og:url" content="https://logankenney.github.io/Agile_Ai/">
 <meta property="og:image" content="https://logankenney.github.io/Agile_Ai/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Agile Ai. Every next step, on schedule.">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Agile Ai · AI project management for teams that build">
-<meta name="twitter:description" content="Agile Ai is AI project management for teams that build. Schedules from your own spreadsheets, a live critical path, daily logs and action items, with every recommendation approved by a named person.">
+<meta name="twitter:title" content="Agile Ai · Ai project management. Every next step, on schedule.">
+<meta name="twitter:description" content="Agile Ai: Ai project management. Every next step, on schedule. Schedules from your own spreadsheets, a live critical path, daily logs and action items, with every recommendation approved by a named person.">
 <meta name="twitter:image" content="https://logankenney.github.io/Agile_Ai/og-image.png">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Agile Ai", "applicationCategory": "BusinessApplication", "operatingSystem": "Windows", "url": "https://logankenney.github.io/Agile_Ai/", "image": "https://logankenney.github.io/Agile_Ai/apple-touch-icon.png", "description": "Agile Ai is AI project management for teams that build. Schedules from your own spreadsheets, a live critical path, daily logs and action items, with every recommendation approved by a named person.", "publisher": {"@type": "Organization", "name": "Mentis Veritas", "url": "https://mentisveritas.com/"}}</script>
-<title>Agile Ai · AI project management for teams that build</title>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Agile Ai", "applicationCategory": "BusinessApplication", "operatingSystem": "Windows", "url": "https://logankenney.github.io/Agile_Ai/", "image": "https://logankenney.github.io/Agile_Ai/apple-touch-icon.png", "description": "Agile Ai: Ai project management. Every next step, on schedule. Schedules from your own spreadsheets, a live critical path, daily logs and action items, with every recommendation approved by a named person.", "publisher": {"@type": "Organization", "name": "Mentis Veritas", "url": "https://mentisveritas.com/"}}</script>
+<title>Agile Ai · Ai project management. Every next step, on schedule.</title>
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="theme-color" content="#f7f5ef">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <style>
   /* Agile Ai (2026-11-30). The family sheet (Smart Docs Ai, Noodle Mind Ai): paper ground, ink text; schedule teal and critical-path coral; no cards, frames or filled panels. */
   :root {
@@ -53,11 +53,17 @@
   nav.primary { display: flex; flex: 1; justify-content: space-evenly; align-items: center; margin: 0 1.5rem; }
   nav.primary a { font-size: 12px; font-weight: 400; letter-spacing: -.01em; text-decoration: none; color: var(--fg); opacity: .8; padding: 0 .25rem; line-height: 48px; transition: opacity .2s ease; }
   nav.primary a:hover, nav.primary a[aria-current="true"] { opacity: 1; }
-  .hdr-spacer { display: inline-block; width: 28px; height: 28px; }
+  /* The clue (Logan 2026-12-06 13:58Z: "add a header to far right that looks mildly elusive and deductive"): a quiet italic question at the far right that opens Pace's recommendations. */
+  .clue { font-family: var(--display); font-style: italic; font-weight: 400; font-size: 12.5px; line-height: 48px; letter-spacing: .01em; color: var(--fg-2); opacity: .55; text-decoration: none; white-space: nowrap; transition: opacity .3s ease, color .3s ease; }
+  .clue span { border-bottom: 1px dotted transparent; transition: border-color .3s ease; }
+  .clue::before { content: ""; display: inline-block; width: 5px; height: 5px; margin: 0 .5em 1px 0; background: var(--accent); transform: rotate(45deg); opacity: .7; vertical-align: middle; }
+  .clue:hover, .clue:focus-visible { opacity: .95; color: var(--fg); outline: none; }
+  .clue:hover span, .clue:focus-visible span { border-bottom-color: currentColor; }
   @media (max-width: 760px) {
     .site-header .wrap { height: auto; flex-wrap: wrap; padding-top: 2px; }
-    .brand, .hdr-spacer { height: 40px; }
-    .hdr-spacer { order: 2; }
+    .brand, .clue { height: 40px; }
+    .clue { order: 2; }
+    .clue { font-size: 11.5px; line-height: 40px; }
     nav.primary { order: 3; flex: 1 0 100%; margin: 0; justify-content: space-between; gap: .25rem; height: 32px; }
     nav.primary a { font-size: 11px; line-height: 32px; padding: 0; letter-spacing: 0; white-space: nowrap; }
     html { scroll-padding-top: 6rem; }
@@ -203,7 +209,7 @@
       <a href="#faq">FAQ</a>
       <a href="#contact">Early access</a>
     </nav>
-    <span class="hdr-spacer" aria-hidden="true"></span>
+    <a class="clue" href="#services" data-tab="tab-recommend" title="Pace has a theory"><span>What slips next?</span></a>
   </div>
 </header>
 
@@ -355,6 +361,10 @@
       });
       tab.focus();
     }
+    // The clue at the far right of the header opens What it does on Pace's recommendations
+    Array.prototype.forEach.call(document.querySelectorAll('a[data-tab]'), function (a) {
+      a.addEventListener('click', function () { var t = document.getElementById(a.getAttribute('data-tab')); if (t) select(t); });
+    });
     tabs.forEach(function (t, i) {
       t.addEventListener('click', function () { select(t); });
       t.addEventListener('keydown', function (e) {
